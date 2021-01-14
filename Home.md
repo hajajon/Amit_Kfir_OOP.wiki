@@ -25,3 +25,8 @@ in here we will show the graph that represent the comparison between the three d
 ![shortest_path scores](https://i.ibb.co/Y0pd4YV/SP.jpg)
 
 Note: i only give only one time table for SCC because connect_component(node_id) is calling to connect_components so they share the time table.
+
+# info about the computer
+processor: i7 
+RAM: 16 GB
+Memory: 512 GB
