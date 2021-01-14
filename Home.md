@@ -19,3 +19,9 @@ we call this method with `shortest_path(src_node, dest_node)` and it will return
 
 the main task is to compare between three different approaches for implementing the method above.
 in here we will show the graph that represent the comparison between the three different approach.
+
+![SCC scores](https://i.ibb.co/ftzsmgm/SCC.jpg)
+
+![shortest_path scores]([url=https://ibb.co/TWm0DpN][img]https://i.ibb.co/Y0pd4YV/SP.jpg[/img][/url])
+
+Note: i only give only one time table for SCC because connect_component(node_id) is calling to connect_components so they share the time table.
